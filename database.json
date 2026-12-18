@@ -1,0 +1,26 @@
+
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Python Basics",
+      "author": "Rahim",
+      "category": "Programming",
+      "price": 350
+    },
+    {
+      "id": 2,
+      "title": "C++ Programming",
+      "author": "Karim",
+      "category": "Programming",
+      "price": 450
+    },
+    {
+      "id": 3,
+      "title": "English Grammar",
+      "author": "Hasan",
+      "category": "Education",
+      "price": 250
+    }
+  ]
+}
